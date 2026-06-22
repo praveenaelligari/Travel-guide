@@ -20,7 +20,7 @@ export const citiesPart3 = [
     description: "CDMX: the world's greatest mega-city where Aztec pyramids, Diego Rivera murals and vibrant street-food culture electrify every boulevard.",
     places: [
       { name: "Zócalo (Plaza de la Constitución)", image: "https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?q=80&w=2070&auto=format&fit=crop", desc: "One of the world's largest city squares, flanked by the Metropolitan Cathedral and the historic National Palace." },
-      { name: "Teotihuacán Pyramids", image: "https://i.pinimg.com/736x/c8/85/65/c88565ede9fb0279b3a1f46125bc6397.jpg", desc: "Ancient 'City of the Gods' 50km from CDMX — the colossal Pyramid of the Sun was built around 100 AD." },
+      { name: "Teotihuacán Pyramids", image: "https://upload.wikimedia.org/wikipedia/commons/3/3b/2020-02-11_Teotihuacan_la_Avenida_de_los_Muertos_y_la_Pir%C3%A1mide_del_Sol.jpg", desc: "Ancient 'City of the Gods' 50km from CDMX — the colossal Pyramid of the Sun was built around 100 AD." },
       { name: "Palacio de Bellas Artes", image: "https://i.pinimg.com/736x/e6/fa/6e/e6fa6e12621fd50573b5aff4a3dd7cfc.jpg", desc: "White marble Art Nouveau and Art Deco cultural palace featuring priceless Diego Rivera murals inside." },
       { name: "Xochimilco Canals", image: "https://thumbs.dreamstime.com/b/trajineras-en-xochimilco-2783804.jpg", desc: "UNESCO pre-Hispanic canal system where colourful trajinera gondolas drift past floating gardens (chinampas)." },
       { name: "Frida Kahlo's Blue House", image: "https://i.pinimg.com/736x/da/a2/30/daa23096ecb12b9c143f7b1b1cf407e7.jpg", desc: "La Casa Azul in Coyoacán — the birthplace and home of Mexico's most iconic artist, preserved as a museum." },
@@ -47,7 +47,7 @@ export const citiesPart3 = [
     cardImage: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=2070&auto=format&fit=crop",
     description: "A city of record-breakers — where the world's tallest tower, man-made islands and 7-star hotels push what is possible.",
     places: [
-      { name: "Burj Khalifa", image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=2070&auto=format&fit=crop", desc: "The world's tallest building at 829.8m with observation decks on floors 124 and 148 above the clouds." },
+      { name: "Burj Khalifa", image: "https://upload.wikimedia.org/wikipedia/fr/b/b0/Burj_Khalifa.JPG", desc: "The world's tallest building at 829.8m with observation decks on floors 124 and 148 above the clouds." },
       { name: "Palm Jumeirah", image: "https://c4.wallpaperflare.com/wallpaper/35/462/475/panorama-dubai-dubai-uae-wallpaper-preview.jpg", desc: "Iconic artificial palm-tree-shaped archipelago — one of the great engineering feats of the 21st century." },
       { name: "Dubai Mall & Fountain", image: "https://img.freepik.com/premium-photo/dubais-iconic-attractions-including-dubai-fountain-dubai-mall-draw-millions-visitors_1222259-236.jpg?semt=ais_hybrid&w=740&q=80", desc: "The world's biggest mall with 1,200 stores, an aquarium, ice rink and the stunning Dubai Fountain outside." },
       { name: "Burj Al Arab Hotel", image: "https://images.unsplash.com/photo-1546412414-e1885259563a?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D", desc: "The world's only 7-star hotel, built on its own artificial island and shaped like a billowing dhow sail." },
@@ -75,7 +75,7 @@ export const citiesPart3 = [
     cardImage: "https://images.unsplash.com/photo-1517090504586-fde19ea6066f?q=80&w=2070&auto=format&fit=crop",
     description: "Canada's largest city is a true multicultural mosaic — over 200 nationalities sharing world-class food, sport and culture.",
     places: [
-      { name: "CN Tower", image: "https://i.pinimg.com/736x/2c/02/96/2c0296b6aa19f5907af8b1d349ced85a.jpg", desc: "Iconic 553m freestanding tower with a breathtaking glass floor, EdgeWalk harness experience and 360 Restaurant." },
+      { name: "CN Tower", image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Toronto_-_ON_-_Toronto_Harbourfront7.jpg", desc: "Iconic 553m freestanding tower with a breathtaking glass floor, EdgeWalk harness experience and 360 Restaurant." },
       { name: "Royal Ontario Museum", image: "https://images.unsplash.com/photo-1667903717735-d6c58672839f?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cm95YWwlMjBvbnRhcmlvJTIwbXVzZXVtfGVufDB8fDB8fHww", desc: "Canada's largest museum of world culture and natural history with Daniel Libeskind's dramatic Crystal expansion." },
       { name: "Distillery District", image: "https://i.pinimg.com/originals/f0/eb/a3/f0eba3faeacfecce5069bf9755bc7d06.jpg?nii=t", desc: "Pedestrian-only Victorian red-brick complex of galleries, artisan studios, microbreweries and restaurants." },
       { name: "Toronto Islands", image: "https://i.pinimg.com/originals/79/b5/e6/79b5e634d8bda6d098af2f026745a596.jpg?nii=t", desc: "15 car-free islands a short ferry ride from downtown with beaches, bike paths and city skyline panoramas." },

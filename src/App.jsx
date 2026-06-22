@@ -129,7 +129,8 @@ export default function App() {
                     src={city.cardImage}
                     alt={city.name}
                     className="city-card-img"
-                    onError={e => { e.target.src = 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=800'; }}
+                    onLoad={e => e.target.classList.add('img-loaded')}
+                    onError={e => { e.target.classList.add('img-loaded'); e.target.src = 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=800'; }}
                   />
                   <div className="city-card-overlay">
                     <button
@@ -167,7 +168,8 @@ export default function App() {
               src={selectedCity.heroImage}
               alt={selectedCity.name}
               className="hero-bg"
-              onError={e => { e.target.src = 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1600'; }}
+              onLoad={e => e.target.classList.add('img-loaded')}
+              onError={e => { e.target.classList.add('img-loaded'); e.target.src = 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1600'; }}
             />
             <div className="hero-content">
               <button className="hero-back-btn" onClick={goHome}>← All Destinations</button>
@@ -195,7 +197,8 @@ export default function App() {
                         src={place.image}
                         alt={place.name}
                         className="item-img"
-                        onError={e => { e.target.src = 'https://images.unsplash.com/photo-1488085061387-422e29b40080?q=80&w=800'; }}
+                        onLoad={e => e.target.classList.add('img-loaded')}
+                        onError={e => { e.target.classList.add('img-loaded'); e.target.src = 'https://images.unsplash.com/photo-1488085061387-422e29b40080?q=80&w=800'; }}
                       />
                       <button
                         className={`heart-btn item-like-btn ${likes[itemId] ? 'active' : ''}`}
@@ -225,7 +228,8 @@ export default function App() {
                         src={food.image}
                         alt={food.name}
                         className="item-img"
-                        onError={e => { e.target.src = 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=800'; }}
+                        onLoad={e => e.target.classList.add('img-loaded')}
+                        onError={e => { e.target.classList.add('img-loaded'); e.target.src = 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=800'; }}
                       />
                       <button
                         className={`heart-btn item-like-btn ${likes[itemId] ? 'active' : ''}`}
@@ -280,7 +284,8 @@ export default function App() {
                             src={city.cardImage}
                             alt={city.name}
                             className="city-card-img"
-                            onError={e => { e.target.src = 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=800'; }}
+                            onLoad={e => e.target.classList.add('img-loaded')}
+                            onError={e => { e.target.classList.add('img-loaded'); e.target.src = 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=800'; }}
                           />
                           <div className="city-card-overlay">
                             <button
@@ -309,7 +314,8 @@ export default function App() {
                               src={item.image}
                               alt={item.name}
                               className="item-img"
-                              onError={e => { e.target.src = 'https://images.unsplash.com/photo-1488085061387-422e29b40080?q=80&w=800'; }}
+                              onLoad={e => e.target.classList.add('img-loaded')}
+                              onError={e => { e.target.classList.add('img-loaded'); e.target.src = 'https://images.unsplash.com/photo-1488085061387-422e29b40080?q=80&w=800'; }}
                             />
                             <span className="item-type-badge">{item.type}</span>
                             <button

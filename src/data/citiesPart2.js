@@ -103,7 +103,7 @@ export const citiesPart2 = [
     cardImage: "https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5f?q=80&w=2098&auto=format&fit=crop",
     description: "The Cidade Maravilhosa — samba, Carnival, world-class beaches and dramatic mountains at every turn.",
     places: [
-      { name: "Christ the Redeemer", image: "https://i.pinimg.com/736x/d9/f8/f9/d9f8f9ed748b78c3e951c3338342a9c9.jpg", desc: "38m Art Deco statue of Jesus with outstretched arms at 710m atop Corcovado Mountain — a New 7 Wonders choice." },
+      { name: "Christ the Redeemer", image: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Rio_de_Janeiro_-_Cristo_Redentor_01.jpg", desc: "38m Art Deco statue of Jesus with outstretched arms at 710m atop Corcovado Mountain — a New 7 Wonders choice." },
       { name: "Copacabana Beach", image: "https://i.pinimg.com/736x/c8/63/bd/c863bde158427f80a0c487d23984cca0.jpg", desc: "Iconic 4km crescent of golden sand with a mosaic promenade — the world's most famous urban beach." },
       { name: "Sugarloaf Mountain", image: "https://i.pinimg.com/736x/31/ca/10/31ca10469698c58cb373db376f61eb5f.jpg", desc: "396m granite monolith at the entrance to Guanabara Bay — two cable car rides to breathtaking panoramas." },
       { name: "Ipanema Beach", image: "https://i.pinimg.com/736x/19/c7/19/19c719bafc672d504945106af873eec2.jpg", desc: "Rio's trendiest beach immortalised in 'The Girl from Ipanema' — famous for golden sunsets and beach football." },
@@ -140,11 +140,11 @@ export const citiesPart2 = [
       { name: "Hyde Park", image: "https://wallpapercave.com/wp/wp9925179.jpg", desc: "350-acre Royal Park with the Serpentine Lake, Diana Memorial Fountain and Speaker's Corner." },
       { name: "Westminster Abbey", image: "https://cms.througheternity.com/upload/CONF83/20230110/westminster_abbey_jubilee_gallery.jpg", desc: "Gothic royal church of coronations, royal weddings, burials of Newton, Darwin and Dickens." },
       { name: "The Shard", image: "https://www.twinfm.com/assets/uploaded/images/news/dboxepa1ushero-city-cluster-1-wecompresscom.jpg", desc: "Europe's tallest glass skyscraper at 309.6m with dizzying 360° observation decks across floors 68–72." },
-      { name: "Camden Market", image: "https://wallpapercrafter.com/desktop/214338-camden-camden-market-concentrated-and-art-hd.jpg", desc: "Alternative north London hub of global street food, vintage fashion, live music and creative independent stalls." }
+      { name: "Camden Market", image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Camden_markets_entrance.JPG", desc: "Alternative north London hub of global street food, vintage fashion, live music and creative independent stalls." }
     ],
     foods: [
       { name: "Fish and Chips", image: "https://i.pinimg.com/originals/0d/05/ea/0d05ea5cb352ba881067605fc234832c.jpg", desc: "Crispy beer-battered cod or haddock with thick-cut chips — best with malt vinegar and mushy peas." },
-      { name: "Full English Breakfast", image: "https://ramzincafe.com/storage/app/public/products/RLBYfJCxzjRjvGnM3fXhQIkAF90ggfEl4mbrJRpz.png", desc: "The great British fry-up: back bacon, eggs, sausages, baked beans, black pudding, mushrooms and toast." },
+      { name: "Full English Breakfast", image: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Full_English_breakfast_%28cropped%29.jpg", desc: "The great British fry-up: back bacon, eggs, sausages, baked beans, black pudding, mushrooms and toast." },
       { name: "Sunday Roast", image: "https://i.pinimg.com/originals/88/2c/fe/882cfe0561a2247e91c491022694f315.jpg", desc: "Sacred British institution — roast beef with roasties, Yorkshire pudding, horseradish and seasonal vegetables." },
       { name: "Afternoon Tea", image: "https://cdn.tatlerasia.com/tatlerasia/i/2023/04/11184819-tea_cover_1599x1091.jpg", desc: "Tiered spread of finger sandwiches, warm scones with clotted cream and jam, and pastel-iced cakes with Earl Grey." },
       { name: "Bangers and Mash", image: "https://t4.ftcdn.net/jpg/03/94/91/41/360_F_394914176_S58zkN5GUD60ppJ8e19b1qaWy6BtkX62.jpg", desc: "Caramelised-onion gravy-smothered pork sausages on a cloud of buttery mashed potato — British comfort food." },

@@ -141,10 +141,78 @@ body {
 .container { max-width: 1260px; margin: 0 auto; padding: 0 24px 80px; }
 .city-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 26px; }
 
+/* ─── Skeleton Shimmer (image loading placeholder) ──── */
+@keyframes shimmer {
+  0%   { background-position: -800px 0; }
+  100% { background-position:  800px 0; }
+}
+.skeleton-shimmer {
+  background: linear-gradient(90deg,
+    rgba(255,255,255,0.04) 25%,
+    rgba(255,255,255,0.12) 50%,
+    rgba(255,255,255,0.04) 75%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s infinite linear;
+}
+[data-theme="light"] .skeleton-shimmer {
+  background: linear-gradient(90deg,
+    rgba(0,0,0,0.04) 25%,
+    rgba(0,0,0,0.10) 50%,
+    rgba(0,0,0,0.04) 75%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s infinite linear;
+}
+/* Images start invisible, fade in once loaded */
+.city-card-img,
+.item-img,
+.hero-bg {
+  opacity: 0;
+  transition: opacity 0.35s ease, transform 0.7s ease;
+}
+.city-card-img.img-loaded,
+.item-img.img-loaded,
+.hero-bg.img-loaded {
+  opacity: 1;
+}
+/* Shimmer placeholder behind each image */
+.city-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.city-card,
+.item-img-wrapper,
+.hero-section {
+  background: linear-gradient(90deg,
+    rgba(255,255,255,0.04) 25%,
+    rgba(255,255,255,0.12) 50%,
+    rgba(255,255,255,0.04) 75%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s infinite linear;
+}
+[data-theme="light"] .city-card,
+[data-theme="light"] .item-img-wrapper,
+[data-theme="light"] .hero-section {
+  background: linear-gradient(90deg,
+    rgba(0,0,0,0.05) 25%,
+    rgba(0,0,0,0.12) 50%,
+    rgba(0,0,0,0.05) 75%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s infinite linear;
+}
+/* Stop shimmer once image is loaded */
+.city-card:has(.city-card-img.img-loaded),
+.item-img-wrapper:has(.item-img.img-loaded),
+.hero-section:has(.hero-bg.img-loaded) {
+  animation: none;
+  background: none;
+}
+
 /* ─── City Card ──────────────────────────────────── */
-.city-card { position: relative; height: 370px; border-radius: var(--radius); overflow: hidden; cursor: pointer; box-shadow: var(--shadow); transition: var(--transition); }
-.city-card:hover { transform: translateY(-8px) scale(1.01); box-shadow: 0 32px 60px rgba(0,0,0,0.35); }
-.city-card-img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; }
+.city-card { position: relative; height: 370px; border-radius: var(--radius); overflow: hidden; cursor: pointer; box-shadow: var(--shadow); transition: var(--transition); content-visibility: auto; contain-intrinsic-size: 0 370px; }
+.city-card:hover { transform: translateY(-8px) scale(1.01); box-shadow: 0 32px 60px rgba(0,0,0,0.35); animation: none; }
+.city-card-img { width: 100%; height: 100%; object-fit: cover; }
 .city-card:hover .city-card-img { transform: scale(1.07); }
 .city-card-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.93) 0%, rgba(0,0,0,0.15) 55%, transparent 100%); display: flex; flex-direction: column; justify-content: flex-end; padding: 26px; color: #fff; }
 .city-card-country { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 3px; color: var(--accent); font-weight: 700; margin-bottom: 4px; opacity: 0; transform: translateY(8px); transition: var(--transition); }
